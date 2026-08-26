@@ -1,0 +1,204 @@
+
+/* ==========================================================================
+   Configurações Globais & Variáveis
+   ========================================================================== */
+:root {
+  --primary-color: #1e3a8a;       /* Azul escuro vibrante */
+  --secondary-color: #3b82f6;     /* Azul médio */
+  --accent-color: #60a5fa;        /* Azul claro para destaques */
+  --bg-color: #f8fafc;            /* Fundo suave off-white/azul de fundo */
+  --card-bg: #ffffff;             /* Fundo dos cards e artigos */
+  --text-main: #1e293b;           /* Texto escuro legível */
+  --text-muted: #64748b;          /* Texto secundário */
+  --border-color: #e2e8f0;        /* Linhas e bordas */
+  --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-color);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ==========================================================================
+   Cabeçalho e Navegação
+   ========================================================================== */
+.site-header {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.site-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: -0.5px;
+}
+
+.site-subtitle {
+  font-size: 1.1rem;
+  color: var(--accent-color);
+  font-weight: 300;
+}
+
+.site-nav {
+  background-color: #0f172a;
+  border-bottom: 3px solid var(--secondary-color);
+}
+
+.site-nav ul {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+}
+
+.site-nav a {
+  display: block;
+  padding: 15px 20px;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+  background-color: var(--secondary-color);
+}
+
+/* ==========================================================================
+   Layout Principal (Main + Sidebar)
+   ========================================================================== */
+.main-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+  .main-content {
+    grid-template-columns: 2.5fr 1fr;
+  }
+}
+
+/* ==========================================================================
+   Artigo do Blog
+   ========================================================================== */
+.blog-post {
+  background-color: var(--card-bg);
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.post-category {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: var(--primary-color);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.post-title {
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.post-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 25px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 15px;
+}
+
+.post-content p {
+  margin-bottom: 18px;
+  font-size: 1.05rem;
+}
+
+.post-content h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin: 25px 0 12px;
+}
+
+/* ==========================================================================
+   Sidebar (Barra Lateral)
+   ========================================================================== */
+.sidebar .widget {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  margin-bottom: 20px;
+}
+
+.widget h3 {
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 6px;
+}
+
+.widget ul {
+  list-style: none;
+}
+
+.widget li {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.widget li:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* ==========================================================================
+   Rodapé
+   ========================================================================== */
+.site-footer {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 0;
+  margin-top: auto;
+  font-size: 0.95rem;
+}
